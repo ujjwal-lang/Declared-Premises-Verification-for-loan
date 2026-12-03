@@ -1,5 +1,11 @@
 # Customer-led premises verification
 
+<p align="center">
+  <a href="https://ujjwal-lang.github.io/Declared-Premises-Verification-for-loan/"><strong>▶ Open the Interactive Prototype</strong></a>
+</p>
+
+---
+
 A self-serve mobile journey that lets a borrower verify their declared residential or business address from their own phone — and that reaches a decision without a person reviewing the submission.
 
 Built as a product case study for a lending context. Concept work only; not affiliated with or endorsed by any lender, and no brand assets are reproduced.
